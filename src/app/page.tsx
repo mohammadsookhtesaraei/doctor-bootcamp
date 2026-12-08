@@ -4,6 +4,7 @@ import GlobalSearchBox from "@/components/GlobalSearchBox/GlobalSearchBox";
 import MyDoctorLogo from "@/logo/my-doctor.logo";
 
 const HomePage = (): ReactElement => {
+  throw new Error("hello")
   return (
     <div className="grid min-h-full content-center justify-items-center gap-8">
       <h1 className="text-400 inline-flex items-center gap-4">
