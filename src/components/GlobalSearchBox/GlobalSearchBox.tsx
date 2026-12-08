@@ -2,9 +2,9 @@ import MingcuteLocationLine from "@/icons/MingcuteLocationLine";
 import MingcuteSearchLine from "@/icons/MingcuteSearchLine";
 import { ReactElement} from "react"
 
-type GlobalSearchBoxProps={};
 
- const GlobalSearchBox = ({}:GlobalSearchBoxProps):ReactElement => {
+
+ const GlobalSearchBox = ():ReactElement => {
   return (
     <div className=" group flex items-center gap-2 px-4 border border-gray-20 rounded-full w-[min(50rem,100%)] focus-within:border-primary">
       <div className="grid items-center text-[1.5rem] group-has-[input:focus]:text-primary">

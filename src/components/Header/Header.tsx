@@ -6,9 +6,9 @@ import { usePathname } from "next/navigation";
 import clsx from "clsx";
 
 
-type HeaderProps={};
 
- const Header = ({}:HeaderProps):ReactElement => {
+
+ const Header = ():ReactElement => {
   const pathName=usePathname();
   return (
     <header className="flex items-center gap-2 py-4 shadow-400">
